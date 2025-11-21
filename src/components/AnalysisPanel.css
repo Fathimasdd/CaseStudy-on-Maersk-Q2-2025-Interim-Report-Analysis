@@ -1,0 +1,109 @@
+.analysis-panel
+{
+  height:100%;
+  overflow-y:auto;
+}
+.analysis-section,
+.findings-section,
+.supporting-evidence-section
+{
+  margin-bottom:2rem;
+}
+.analysis-section h2,
+.findings-section h2,
+.supporting-evidence-section h2
+{
+  color:#2c3e50;
+  font-size:1.5rem;
+  margin-bottom:1rem;
+  padding-bottom:0.5rem;
+  border-bottom:2px solid #3498db;
+}
+.analysis-section p
+{
+  line-height:1.8;
+  color:#34495e;
+  margin-bottom:1rem;
+}
+.finding-item
+{
+  margin-bottom:1.5rem;
+  padding:1rem;
+  background-color:#f8f9fa;
+  border-left:4px solid #3498db;
+  border-radius:4px;
+}
+.finding-item h3
+{
+  color:#2c3e50;
+  font-size:1.1rem;
+  margin-bottom:0.5rem;
+}
+.finding-item p
+{
+  line-height:1.6;
+  color:#34495e;
+}
+.reference-link
+{
+  display:inline-block;
+  color:#3498db;
+  font-weight:600;
+  cursor:pointer;
+  padding:0 2px;
+  border-radius:3px;
+  transition:all 0.2s;
+  position:relative;
+}
+.reference-link:hover
+{
+  color:#2980b9;
+  background-color:#ebf5fb;
+  transform:scale(1.1);
+}
+.reference-link:active
+{
+  transform:scale(0.95);
+}
+.supporting-evidence-section
+{
+  background-color:#f8f9fa;
+  padding:1.5rem;
+  border-radius:8px;
+}
+.evidence-item
+{
+  margin-bottom:1.5rem;
+}
+.evidence-item p
+{
+  color:#2c3e50;
+  font-weight:500;
+  margin-bottom:0.5rem;
+}
+.evidence-item blockquote
+{
+  margin-left:1rem;
+  padding-left:1rem;
+  border-left:3px solid #3498db;
+  color:#555;
+  font-style:italic;
+  line-height:1.6;
+}
+.analysis-panel::-webkit-scrollbar
+{
+  width:8px;
+}
+.analysis-panel::-webkit-scrollbar-track
+{
+  background:#f1f1f1;
+}
+.analysis-panel::-webkit-scrollbar-thumb
+{
+  background:#888;
+  border-radius:4px;
+}
+.analysis-panel::-webkit-scrollbar-thumb:hover
+{
+  background:#555;
+}
